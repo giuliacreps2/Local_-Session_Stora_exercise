@@ -17,17 +17,42 @@
       <div class="row">
         <div class="col"></div>
         <div class="col-6">
-          <h1>Form</h1>
+          <h1 class="mb-5">Form</h1>
+          <!-- PROGRESS BAR -->
+          <h4>Quanto tempo ci impieghi a compilare tutto il form?</h4>
+          <p>
+            Ogni volta che termini la compilazione del form refresha la pagina e stoppa il tempo. Vince chi compila tutti gli step nel minor tempo possibile.
+          </p>
+          <div class="progress mb-5" role="progressbar" aria-label="Example with label" aria-valuenow="25" aria-valuemin="0" aria-valuemax="100">
+            <div id="progress-bar" class="progress-bar" style="width: 1%; height: 40px"><p id="second"></p></div>
+          </div>
+          <!-- FORM -->
+          <p class="fw-lighter mb-3">Utenti pre-registratati: <span id="template-literals"></span></p>
           <form>
             <div class="mb-3">
               <label for="exampleInputUserName" class="form-label">User Name</label>
               <input id="text-box" class="form-control" type="text" placeholder="es: Mario Rossi" aria-label="default input example" />
             </div>
             <div class="row justify-content-center mt-3">
-              <div class="col col-12 col-md-6 text-center">
+              <div class="col col-12 col-md-8 text-center">
                 <button class="btn btn-success" id="save">SALVA</button>
                 <button class="btn btn-info" id="load">RICARICA</button>
                 <button class="btn btn-danger" id="reset">RESETTA</button>
+                <button class="btn btn-secondary">
+                  <svg
+                    id="stop"
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="16"
+                    height="16"
+                    fill="currentColor"
+                    class="bi bi-stop-circle-fill"
+                    viewBox="0 0 16 16"
+                  >
+                    <path
+                      d="M16 8A8 8 0 1 1 0 8a8 8 0 0 1 16 0M6.5 5A1.5 1.5 0 0 0 5 6.5v3A1.5 1.5 0 0 0 6.5 11h3A1.5 1.5 0 0 0 11 9.5v-3A1.5 1.5 0 0 0 9.5 5z"
+                    />
+                  </svg>
+                </button>
               </div>
             </div>
           </form>
